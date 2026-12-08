@@ -25,7 +25,8 @@ the lines that pass.
 
 ## Open work
 
-- [ ] <first item — what, why, how you'll know it's done>
+- [ ] **T-1. Name the edge area and its boundary.** The scope is one edge area (`docs/SCOPE.md`), but which one isn't recorded in the repo. Done when `CLAUDE.md` §Project names it and the boundary source is in `data/DATA.md`.
+- [ ] **T-2. Fiscal collaboration with `edmonton-tax-viz` (long-term).** What the area's growth costs the city, using that project's revenue-per-acre numbers rather than a rebuild here. Not started; message the `edmonton-tax-viz` session when the timeline is far enough along.
 
 ### Waiting on the owner
 
