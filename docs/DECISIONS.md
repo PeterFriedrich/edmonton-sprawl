@@ -19,3 +19,4 @@ locks, add a row; when one is superseded, strike it (`~~...~~`) or mark it
 
 | When | Decision | Full reasoning |
 |------|----------|----------------|
+| 2026-12-08 | Scope is one Edmonton edge area, not the whole city; the fiscal cost of its growth is deferred to a later collaboration with `edmonton-tax-viz` rather than built here. Rejected: citywide coverage. [unverifiable] | `docs/SCOPE.md` |

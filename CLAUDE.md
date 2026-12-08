@@ -6,7 +6,7 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-<One or two sentences: what this is, what it produces, what it deliberately is not.>
+Urban sprawl in one Edmonton edge area: how it grew over time and what that growth implies, shown on an interactive timeline. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
 
 ## Key Files
 - `TODO.md` — living backlog and **the source of truth for progress**. Read it first to know what to work on; update it in place as items open/close. Session summaries narrate *what happened*; TODO.md owns *what's left*. Never redo a closed item without asking — its `## Done` section lists every closed item in one line each. Conversely, an *open* item can be stale — reproduce the symptom and re-measure the stated cause before acting on it. **When an item closes, move its body to `docs/TODO_archive.md` and leave a `## Done` line** (`python tools/todo_archive.py` does it in bulk) — this file is read every session, so it must hold live work, not history.
