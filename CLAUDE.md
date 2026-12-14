@@ -8,6 +8,13 @@
 ## Project
 Urban sprawl in one Edmonton edge area: how it grew over time and what that growth implies, shown on an interactive timeline. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
 
+## Sibling projects
+This project leans on the other Edmonton projects on this box rather than rebuilding what they own. Ask them with `SendMessage` (`ListAgents` for who's live), and verify what comes back before using it. Their replies are filed in `/home/opc/research/edmonton-sprawl/` (`rounds.md` logs them).
+- `edmonton-tax-viz`: revenue per acre, assessment by neighbourhood (2012–2023 + 2026), building permits (from 2009), the neighbourhood name-correction map. It owns the fiscal numbers; the fiscal side here (T-2) grows over time by working with it.
+- `edmonton-land-value`: how city investments (e.g. LRT lines) and key events move land values.
+- `civic-docs-index`: council documents. Search titles with `~/civic-docs-index/bin/search "words" --titles-only`; message it for a document's text.
+- `open-data-search` MCP (`search_datasets`): search the Edmonton open-data catalogue first, before browsing the portal.
+
 ## Key Files
 - `TODO.md` — living backlog and **the source of truth for progress**. Read it first to know what to work on; update it in place as items open/close. Session summaries narrate *what happened*; TODO.md owns *what's left*. Never redo a closed item without asking — its `## Done` section lists every closed item in one line each. Conversely, an *open* item can be stale — reproduce the symptom and re-measure the stated cause before acting on it. **When an item closes, move its body to `docs/TODO_archive.md` and leave a `## Done` line** (`python tools/todo_archive.py` does it in bulk) — this file is read every session, so it must hold live work, not history.
 - `docs/DECISIONS.md` — append-only index of locked decisions: one row + pointer to the doc holding the full reasoning. **Add a row whenever a decision locks.** Check it before re-opening anything that feels "already settled".
