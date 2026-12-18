@@ -12,5 +12,5 @@ no bullet here — the brief already carries `docs/DECISIONS.md`.
 
 ## Out of scope
 
-- **Citywide coverage** — the project studies one edge area, so the timeline can go deep on it; widening to all of Edmonton is a different project.
+- **Citywide coverage** — the project studies one edge-anchored slice of neighbourhoods (`docs/AREA_SELECTION.md`), so the timeline can go deep on it; widening to all of Edmonton is a different project.
 - **Fiscal cost of the growth, as a standalone model** — what this development pattern costs the city comes in over time, built with `edmonton-tax-viz`, which owns the revenue-per-acre numbers; don't rebuild those here.

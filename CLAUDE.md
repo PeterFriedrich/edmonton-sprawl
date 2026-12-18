@@ -6,7 +6,7 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-Urban sprawl in one Edmonton edge area: how it grew over time and what that growth implies, shown on an interactive timeline. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
+Urban sprawl in one Edmonton slice: a contiguous run of whole neighbourhoods from the growing edge inward along one corridor or district, showing how it grew over time and what that growth implies, on an interactive timeline with greenfield and infill as two tracks. Selection criteria: `docs/AREA_SELECTION.md`. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
 
 ## Sibling projects
 This project leans on the other Edmonton projects on this box rather than rebuilding what they own. Ask them with `SendMessage` (`ListAgents` for who's live), and verify what comes back before using it. Their replies are filed in `/home/opc/research/edmonton-sprawl/` (`rounds.md` logs them).
