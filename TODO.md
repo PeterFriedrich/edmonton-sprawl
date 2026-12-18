@@ -25,9 +25,8 @@ the lines that pass.
 
 ## Open work
 
-- [ ] **T-1. Choose the slice and its neighbourhoods.** The study unit is one edge-anchored slice of whole neighbourhoods, and the criteria are locked (`docs/AREA_SELECTION.md`). Next: rewrite the held round 2 prompt (`/home/opc/research/edmonton-sprawl/area_candidates_prompt_DRAFT.md`) from those criteria, with tax-viz's four slices as candidates and a W6 sensitivity test at 0 and 20. Done when `CLAUDE.md` §Project names the slice and `data/DATA.md` records its neighbourhood list and boundary source.
+- [ ] **T-1. Choose the slice and its neighbourhoods.** The study unit is one edge-anchored slice of whole neighbourhoods, and the criteria are locked (`docs/AREA_SELECTION.md`). Round 2 prompt is ready to send (`/home/opc/research/edmonton-sprawl/area_candidates_prompt_2026-12-18.md`): tax-viz's four slices, contiguous lists and a connector rule, W6 sensitivity at 0 and 20. Next: the owner sends it; verify and file the reply. Done when `CLAUDE.md` §Project names the slice and `data/DATA.md` records its neighbourhood list and boundary source.
 - [ ] **T-2. Fiscal collaboration with `edmonton-tax-viz` (long-term).** What the area's growth costs the city, using that project's revenue-per-acre numbers rather than a rebuild here. Not started; message the `edmonton-tax-viz` session when the timeline is far enough along.
-- [ ] **T-3. Check that each candidate slice is contiguous.** tax-viz flagged that its four slices may not be adjacent end to end. Test neighbourhood adjacency with the `65fr-66s6` polygons before round 2 fixes a corridor.
 - [ ] **T-4. Look for historical neighbourhood boundaries.** `65fr-66s6` holds current shapes only (0 rows with an end date, checked 2026-12-14). Round 1 cites 2016 and 2021 census-day snapshots and a "Neighbourhood Boundaries : 2019" region; check whether they exist and differ from today's shapes (feeds H4).
 - [ ] **T-5. Decide whether the 2024/2025 assessment gap matters here.** tax-viz measured 131 accounts missing in 2024 and 2025, and a mis-captured 2025 roll (`~/edmonton-tax-viz/docs/SPEC_temporal.md` §0.4). Count rows per year inside the chosen slice and say whether a growth timeline can bridge it.
 - [ ] **T-6. Guard the selection once the area list exists.** Tests for: area IDs are a subset of current neighbourhoods; the slice is contiguous; at least one neighbourhood has new-subdivision permits and one has infill permits; weights sum to 100; no cost or revenue dollar fields in selection outputs. Then replace `[unverifiable]` on the 2026-12-18 `docs/DECISIONS.md` rows with the test names.
@@ -37,3 +36,7 @@ the lines that pass.
 ### Waiting on the owner
 
 ## Done
+
+Closed items moved out of `## Open work` live in **`docs/TODO_archive.md`** — one line each below, reasoning there.
+
+- [x] **T-3. Check that each candidate slice is contiguous.** — DONE 2026-12-18 · `docs/TODO_archive.md`
