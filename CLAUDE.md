@@ -8,6 +8,14 @@
 ## Project
 Urban sprawl in one Edmonton slice: a contiguous run of whole neighbourhoods from the growing edge inward along one corridor or district, showing how it grew over time and what that growth implies, on an interactive timeline with greenfield and infill as two tracks. Selection criteria: `docs/AREA_SELECTION.md`. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
 
+- **Who it's for:** <the reader or user, concretely>
+- **What it answers:** How did one stretch of Edmonton, from the growing edge back toward older neighbourhoods, fill in over the decades, and what does that pattern of growth imply?
+
+<!-- TEMPLATE: write the two lines above at project start, before any code; edit them when
+     they change. They feed the Claude web brief, and a portfolio case study's Summary
+     cites them later instead of restating them. A project that can't fill them yet
+     is still scoping. -->
+
 ## Sibling projects
 This project leans on the other Edmonton projects on this box rather than rebuilding what they own. Ask them with `SendMessage` (`ListAgents` for who's live), and verify what comes back before using it. Their replies are filed in `/home/opc/research/edmonton-sprawl/` (`rounds.md` logs them).
 - `edmonton-tax-viz`: revenue per acre, assessment by neighbourhood (2012–2023 + 2026), building permits (from 2009), the neighbourhood name-correction map. It owns the fiscal numbers; the fiscal side here (T-2) grows over time by working with it.
@@ -28,12 +36,12 @@ This project leans on the other Edmonton projects on this box rather than rebuil
 - `docs/WEB_CACHE_BUSTING.md` — **read when the project first ships a web page**, or before touching the build step that stamps asset URLs.
 - `docs/CLAUDE_WEB.md` — **read before a Claude web research chat**: the generated brief (`scripts/make_brief.py`), claude.ai Project sync, the reply format. `docs/SCOPE.md` is its one hand-kept input. **A PR that changes a synced file (`docs/BRIEF.md`, `docs/SPEC_*.md`, `docs/ARCHITECTURE.md`, `data/DATA.md`) opens its description with "After merge: press Sync in the claude.ai Project." and the changed synced paths, one per line** — the web side cannot notice it is stale, and the owner syncs by ticking paths. Asked "what do I sync?", answer with the paths first.
 - `docs/COPIER.md` — **read before pulling template changes** (`copier update`) or starting a project from the template.
-- `session-summary/` — session handoff notes. Read the latest before starting work; older ones live in `session-summary/archive/` (don't bulk-read them).
+- `session-summary/` — session handoff notes. **`git fetch` first**: if local master is behind `origin/master`, pull before choosing the newest handoff — a handoff that landed only on origin is the one you need, and a local copy can be dozens of PRs stale. Read the latest before starting work; older ones live in `session-summary/archive/` (don't bulk-read them).
 - <`docs/SPEC_*.md`, `docs/ARCHITECTURE.md`, `docs/RUNBOOK.md` … add as they are written, one line each, with WHEN to read it>
 
 ## Token Efficiency
 - **Never `Read` raw data files** (`.geojson`/`.csv`/large `.json`) — inspect via a small python summary instead. See `docs/TOKEN_EFFICIENCY.md`.
-- Read only the **latest** session summary; keep the 3 most recent at top level, archive older — enforced by `tests/test_loaded_path.py`.
+- Read only the **latest** session summary for your role; keep the 3 most recent **per role** at top level, archive older — enforced by `tests/test_loaded_path.py`. A second session on a worktree (`<repo>-<role>`) ends its handoff names with `-<role>`, and the role is listed in `ROLES` in `scripts/handoff_gap.py` (the test and the SessionStart hook both read it).
 
 ## Session Management
 - **At session start, run `gh issue list --state open` — nothing pushes these to a model.** Automated reports file GitHub issues that email the owner and nobody else; a session sees them solely by going to look. ⚠️ **A working guard on a channel nobody reads is the standing failure mode** — treat an unread report as a finding, not as background.
