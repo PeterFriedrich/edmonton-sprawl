@@ -10,7 +10,8 @@ round 2 scores the candidates (T-1).
 
 The study area is **one contiguous slice of whole current neighbourhoods,
 anchored at the city edge and running inward along one corridor or district**.
-Citywide coverage stays out of scope (`docs/SCOPE.md`).
+Citywide coverage stays out of scope (`docs/SCOPE.md`), except for the pace
+timeline (`docs/SPEC_pace_timeline.md`).
 
 Why a slice and not a single edge area: a slice is what makes the edge-vs-infill
 comparison possible. It also lets one study have both a long history (the older,

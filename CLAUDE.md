@@ -6,7 +6,7 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-Urban sprawl in one Edmonton slice: a contiguous run of whole neighbourhoods from the growing edge inward along one corridor or district, showing how it grew over time and what that growth implies, on an interactive timeline with greenfield and infill as two tracks. Selection criteria: `docs/AREA_SELECTION.md`. It is not a citywide study, and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
+Urban sprawl in one Edmonton slice: a contiguous run of whole neighbourhoods from the growing edge inward along one corridor or district, showing how it grew over time and what that growth implies, on an interactive timeline with greenfield and infill as two tracks. Selection criteria: `docs/AREA_SELECTION.md`. It is not a citywide study, apart from one opening view of the city's pace of growth (`docs/SPEC_pace_timeline.md`), and it does not cost the growth to city finances; that fiscal side is a later collaboration with `edmonton-tax-viz` (see `docs/SCOPE.md`).
 
 - **Who it's for:** <the reader or user, concretely>
 - **What it answers:** How did one stretch of Edmonton, from the growing edge back toward older neighbourhoods, fill in over the decades, and what does that pattern of growth imply?
@@ -37,6 +37,7 @@ This project leans on the other Edmonton projects on this box rather than rebuil
 - `docs/CLAUDE_WEB.md` — **read before a Claude web research chat**: the generated brief (`scripts/make_brief.py`), claude.ai Project sync, the reply format. `docs/SCOPE.md` is its one hand-kept input. **A PR that changes a synced file (`docs/BRIEF.md`, `docs/SPEC_*.md`, `docs/ARCHITECTURE.md`, `data/DATA.md`) opens its description with "After merge: press Sync in the claude.ai Project." and the changed synced paths, one per line** — the web side cannot notice it is stale, and the owner syncs by ticking paths. Asked "what do I sync?", answer with the paths first.
 - `docs/COPIER.md` — **read before pulling template changes** (`copier update`) or starting a project from the template.
 - `session-summary/` — session handoff notes. **`git fetch` first**: if local master is behind `origin/master`, pull before choosing the newest handoff — a handoff that landed only on origin is the one you need, and a local copy can be dozens of PRs stale. Read the latest before starting work; older ones live in `session-summary/archive/` (don't bulk-read them).
+- `docs/SPEC_pace_timeline.md` — plan for the citywide pace timeline (T-9): measure, sources, limits, guards. **Read before building or changing that view.**
 - <`docs/SPEC_*.md`, `docs/ARCHITECTURE.md`, `docs/RUNBOOK.md` … add as they are written, one line each, with WHEN to read it>
 
 ## Token Efficiency
