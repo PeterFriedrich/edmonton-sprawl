@@ -25,6 +25,7 @@ the lines that pass.
 
 ## Open work
 
+- [ ] **T-9. Build the citywide pace timeline.** The opening view: land newly built on per decade, with annexations. Doesn't depend on T-1. Plan: `docs/SPEC_pace_timeline.md`. Next: the owner approves the plan and settles its §7 choices, then step 1 (fetch).
 - [ ] **T-1. Choose the slice and its neighbourhoods.** The study unit is one edge-anchored slice of whole neighbourhoods, and the criteria are locked (`docs/AREA_SELECTION.md`). Round 2 prompt is ready to send (`/home/opc/research/edmonton-sprawl/area_candidates_prompt_2026-12-18.md`): tax-viz's four slices, contiguous lists and a connector rule, W6 sensitivity at 0 and 20. Next: the owner sends it; verify and file the reply. Done when `CLAUDE.md` §Project names the slice and `data/DATA.md` records its neighbourhood list and boundary source.
 - [ ] **T-2. Fiscal collaboration with `edmonton-tax-viz` (long-term).** What the area's growth costs the city, using that project's revenue-per-acre numbers rather than a rebuild here. Not started; message the `edmonton-tax-viz` session when the timeline is far enough along.
 - [ ] **T-4. Look for historical neighbourhood boundaries.** `65fr-66s6` holds current shapes only (0 rows with an end date, checked 2026-12-14). Round 1 cites 2016 and 2021 census-day snapshots and a "Neighbourhood Boundaries : 2019" region; check whether they exist and differ from today's shapes (feeds H4).
